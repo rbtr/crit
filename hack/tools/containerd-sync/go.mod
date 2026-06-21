@@ -11,7 +11,7 @@ require (
 	github.com/containerd/fifo v0.0.0-20190226154929-a9fb20d87448 // indirect
 	github.com/containerd/ttrpc v0.0.0-20190529185706-a5bd8ce9e40b // indirect
 	github.com/containerd/typeurl v0.0.0-20190515163108-7312978f2987 // indirect
-	github.com/docker/distribution v0.0.0-20190205005809-0d3efadf0154 // indirect
+	github.com/docker/distribution v2.8.2-beta.1+incompatible // indirect
 	github.com/docker/go-events v0.0.0-20170721190031-9461782956ad // indirect
 	github.com/docker/go-units v0.4.0 // indirect
 	github.com/godbus/dbus v4.1.0+incompatible // indirect
